@@ -1,0 +1,14 @@
+body {
+    padding: 20px;
+}
+#itemsList, #friendsList, #results {
+    margin-top: 20px;
+}
+.item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.item-row select {
+    margin-left: 10px;
+}
